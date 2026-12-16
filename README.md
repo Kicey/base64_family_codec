@@ -2,7 +2,7 @@
 
 A small, dependency-free encoder and decoder for Base64, Base64URL, MIME Base64, and PEM Base64. All conversions run locally in the browser. No network requests carry input, and input is not persisted.
 
-Target deployment: <https://kicey.github.io/base64_family_codec/>.
+Target deployment: <https://blog.kicey.site/base64_family_codec/>.
 
 ## Development
 
@@ -84,4 +84,4 @@ const bytes = decodeBytes(encoded, variant); // Uint8Array [251, 255]
 
 In this repository's **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source. Then push to `main` or run **Test and deploy GitHub Pages** manually. The workflow checks syntax, runs tests, builds, and deploys only `dist/`. Pull requests run checks without deployment. See [GitHub's custom workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
-The workflow publishes this repository's project page; it does not modify the `kicey.github.io` repository or sibling project pages. All application assets use relative URLs, supporting `/base64_family_codec/` without a custom domain or root-site changes.
+The workflow publishes only this project's page. The project uses the main site's custom domain, `blog.kicey.site`, and loads assets using relative URLs under `/base64_family_codec/`.
